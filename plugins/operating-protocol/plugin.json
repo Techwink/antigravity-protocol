@@ -1,0 +1,6 @@
+{
+  "name": "operating-protocol",
+  "displayName": "Operating Protocol",
+  "version": "1.0.0",
+  "description": "Strict evidence-first RCA, explicit 'implement' execution gate, SemVer discipline, and git commit safeguards for selected projects."
+}
