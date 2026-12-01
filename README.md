@@ -4,15 +4,16 @@ Opt-in Antigravity plugin enforcing evidence-first RCA, `office-hours` + PRD-fir
 
 ## Enable in a Specific Project
 
-Clone this repository directly into `.agents/plugins/operating-protocol` inside any project where you want the protocol active:
+Clone this repository directly into `.agents/plugins/operating-protocol` inside any project where you want the protocol active, and exclude `.agents/` locally so it is never committed to the project's Git:
 
 ```bash
 git clone https://github.com/Techwink/antigravity-protocol.git .agents/plugins/operating-protocol
+echo ".agents/" >> .git/info/exclude
 ```
 
 - Projects **with** `.agents/plugins/operating-protocol/` load `operating-protocol` from Turn 1.
 - Trial, demo, or scratch projects **without** it stay completely unaffected.
-- If you do not want `.agents/plugins/` tracked in a shared team repository, add `.agents/plugins/` to `.git/info/exclude` (or your global `.gitignore`).
+- Using `.git/info/exclude` keeps `.agents/` untracked locally without modifying the project's `.gitignore` (if a project already commits other team files under `.agents/`, exclude `.agents/plugins/` instead).
 
 ## Update Inside Any Project
 
